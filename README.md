@@ -16,8 +16,15 @@ Cyclistic is a fictional Chicago bike-share company seeking to increase annual m
 
 [View the Cyclistic Dashboard on Tableau Public](https://public.tableau.com/app/profile/chris.warnke/viz/CyclisticDifferencesBetweenMembersandCasualUsers/Dashboard1)
 
-[Cyclistic Dashboard 1](visualizations/Dashboard 1 Preview.png)
-[Cyclistic Dashboard 2](visualizations/Dashboard 2 Preview.png)
+
+### Cyclistic Dashboard — When Do Users Ride?
+
+[Cyclistic Monthly Dashboard](Dashboard%20Preview%201.png)
+
+### Cyclistic Dashboard — How Do Users Ride?
+
+[Cyclistic Hourly Dashboard](Dashboard%20Preview%202.png)
+
 
 ## Methodology
 
