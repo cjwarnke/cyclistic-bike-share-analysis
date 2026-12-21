@@ -57,9 +57,9 @@ Across all 12 months analyzed, casual riders had longer average trip durations t
 
 **Seasonal campaigns:** Test membership promotions ahead of periods of elevated casual demand.
 
-**Recreational positioning:** Explore marketing messages that emphasize the value of annual membership for leisure-oriented riders.
+**Recreational positioning:** Explore marketing messages that emphasize the value of annual membership for leisure-oriented riders as well as riders who use the service as an acute, situational alternative to other transportation options.
 
-**Targeted experimentation:** Evaluate segment-specific marketing offers and track membership conversions to identify effective strategies.
+**Targeted experimentation:** Evaluate targeted marketing offers and track membership conversions to identify effective strategies.
 
 ## Limitations
 
@@ -71,7 +71,7 @@ Straight-line distances derived from trip endpoints are not equivalent to actual
 
 Historical Divvy trip data is publicly available from [Divvy Bikes](https://divvybikes.com/system-data) subject to its [Data License Agreement](https://divvybikes.com/data-license-agreement).
 
-Cyclistic is a fictional business used for the Google Data Analytics Certificate case study.
+* *Cyclistic is a fictional business used for the Google Data Analytics Certificate case study.* *
 
 ## Repository Contents
 
