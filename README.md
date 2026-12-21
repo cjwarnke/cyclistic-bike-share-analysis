@@ -19,11 +19,11 @@ Cyclistic is a fictional Chicago bike-share company seeking to increase annual m
 
 ### Cyclistic Dashboard — When Do Users Ride?
 
-[Cyclistic Dashboard Preview 1](Dashboard%201%20Preview.png)
+[Cyclistic Dashboard Preview 1](visualizations/Dashboard%201%20Preview.png)
 
 ### Cyclistic Dashboard — How Do Users Ride?
 
-[Cyclistic Dashboard Preview 2](Dashboard%202%20Preview.png)
+[Cyclistic Dashboard Preview 2](visualizations/Dashboard%202%20Preview.png)
 
 
 ## Methodology
